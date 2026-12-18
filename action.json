@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "action": {"type": "string", "enum": ["click"]},
+    "x": {"type": "integer", "minimum": 0, "maximum": 1000},
+    "y": {"type": "integer", "minimum": 0, "maximum": 1000}
+  },
+  "required": ["action", "x", "y"],
+  "additionalProperties": false
+}
