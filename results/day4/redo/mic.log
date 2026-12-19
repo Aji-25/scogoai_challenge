@@ -1,0 +1,3 @@
+Listening. Say one command.
+{"listen_start_ns": 208113245965083, "audio_seconds": 2.8, "status": "mic_timeout", "close_ms": 156.4644589961972}
+exit 0

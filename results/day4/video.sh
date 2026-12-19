@@ -1,0 +1,1 @@
+exec ffplay -loglevel error -nostats -an -loop 0 -vf fps=30 -left 1040 -top 180 -x 450 -y 250 -window_title "Day4 Motion" /System/Library/CoreServices/NotificationCenter.app/Contents/Resources/mac_widgets-edu_full.mov

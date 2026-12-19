@@ -1,0 +1,339 @@
+{
+ "key": "s5-4-B",
+ "scenario": 5,
+ "rep": 4,
+ "agent": "B",
+ "steps": [
+  {
+   "source": "results/day3/correct.pcm",
+   "stage": "dispatched",
+   "turn_id": 2,
+   "stream_setup_ms": 136.788334,
+   "listen_start_ns": 208969143639750,
+   "flux_events": [
+    {
+     "received_ns": 208969586829625,
+     "event": "Update",
+     "sequence": 1,
+     "transcript": "",
+     "audio_end": 0.24,
+     "end_confidence": 0.0043,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208969827827416,
+     "event": "Update",
+     "sequence": 2,
+     "transcript": "",
+     "audio_end": 0.48,
+     "end_confidence": 0.0002,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208970067882375,
+     "event": "Update",
+     "sequence": 3,
+     "transcript": "",
+     "audio_end": 0.72,
+     "end_confidence": 0.0139,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208970306710458,
+     "event": "StartOfTurn",
+     "sequence": 4,
+     "transcript": "Click",
+     "audio_end": 0.96,
+     "end_confidence": 0.0335,
+     "word_confidence": [
+      0.9468
+     ]
+    },
+    {
+     "received_ns": 208970546631958,
+     "event": "Update",
+     "sequence": 5,
+     "transcript": "Click seven",
+     "audio_end": 1.2,
+     "end_confidence": 0.4287,
+     "word_confidence": [
+      0.9995,
+      0.8076
+     ]
+    },
+    {
+     "received_ns": 208970786794083,
+     "event": "Update",
+     "sequence": 6,
+     "transcript": "click seven",
+     "audio_end": 1.44,
+     "end_confidence": 0.1045,
+     "word_confidence": [
+      0.5503,
+      0.9956
+     ]
+    },
+    {
+     "received_ns": 208971029076375,
+     "event": "Update",
+     "sequence": 7,
+     "transcript": "Click seven,",
+     "audio_end": 1.6800001,
+     "end_confidence": 0.1,
+     "word_confidence": [
+      0.9995,
+      0.999
+     ]
+    },
+    {
+     "received_ns": 208971266187541,
+     "event": "Update",
+     "sequence": 8,
+     "transcript": "Click seven. Wait.",
+     "audio_end": 1.9200001,
+     "end_confidence": 0.2827,
+     "word_confidence": [
+      0.9995,
+      0.9995,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208971507156666,
+     "event": "Update",
+     "sequence": 9,
+     "transcript": "Click seven. Wait.",
+     "audio_end": 2.16,
+     "end_confidence": 0.0509,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      0.9995
+     ]
+    },
+    {
+     "received_ns": 208971746937750,
+     "event": "Update",
+     "sequence": 10,
+     "transcript": "Click seven. Wait. Click",
+     "audio_end": 2.4,
+     "end_confidence": 0.0317,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      1.0,
+      0.9966
+     ]
+    },
+    {
+     "received_ns": 208971987223583,
+     "event": "Update",
+     "sequence": 11,
+     "transcript": "Click seven. Wait. Click eight.",
+     "audio_end": 2.6399999,
+     "end_confidence": 0.4873,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      1.0,
+      0.9995,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208972066178083,
+     "event": "Update",
+     "sequence": 12,
+     "transcript": "Click seven. Wait. Click eight.",
+     "audio_end": 2.72,
+     "end_confidence": 0.5522,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      1.0,
+      0.9995,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208972147437083,
+     "event": "EagerEndOfTurn",
+     "sequence": 13,
+     "transcript": "Click seven. Wait. Click eight.",
+     "audio_end": 2.8,
+     "end_confidence": 0.5181,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      1.0,
+      0.9995,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208972172831666,
+     "event": "EndOfTurn",
+     "sequence": 14,
+     "transcript": "Click seven. Wait. Click eight.",
+     "audio_end": 2.8,
+     "end_confidence": 0.5181,
+     "word_confidence": [
+      0.9995,
+      0.999,
+      1.0,
+      0.9995,
+      1.0
+     ]
+    }
+   ],
+   "capture": {
+    "frame": "8663DD95-47E9-4860-A5A3-C9B76A8B11DA",
+    "window_points": [
+     355,
+     158,
+     674,
+     408
+    ],
+    "app": "com.apple.calculator",
+    "window": 9971
+   },
+   "trigger": "confidence",
+   "trigger_event": "Update",
+   "trigger_sequence": 5,
+   "draft_text": "Click seven",
+   "map_ms": 37.938625,
+   "map_size": 53,
+   "model": "gemini-3.1-flash-lite",
+   "calls": [
+    {
+     "route": "map",
+     "start_ns": 208970548318916,
+     "setup_ms": 0.0,
+     "sent_ms": 2.405334,
+     "error": "CancelledError",
+     "ms": 482.415834
+    },
+    {
+     "route": "map",
+     "start_ns": 208972173866000,
+     "setup_ms": 176.885875,
+     "connect_start_ms": 0.634916,
+     "sent_ms": 178.254208,
+     "ttfb_ms": 694.259541,
+     "headers_ms": 694.626458,
+     "full_ms": 697.85475,
+     "status": 200,
+     "usage": {
+      "promptTokenCount": 426,
+      "candidatesTokenCount": 13,
+      "totalTokenCount": 439,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 426
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     "ms": 697.964
+    }
+   ],
+   "cancellations": [
+    "partial_transcript_changed"
+   ],
+   "invalidations": [
+    {
+     "at_ns": 208971029191291,
+     "version": 2,
+     "reason": "partial_transcript_changed",
+     "draft_in_flight": true
+    }
+   ],
+   "voice_reference": "clip_amplitude",
+   "speech_end_ns": 208971792389750,
+   "voice_ms": 380.441916,
+   "audio_seconds": 2.96,
+   "transcript": "Click seven. Wait. Click eight.",
+   "action": {
+    "action": "click",
+    "control": 35,
+    "target": "8",
+    "x": 745,
+    "y": 517
+   },
+   "completed_ns": 208972879994083,
+   "validation_ms": 7.606833,
+   "click_ms": 0.045167,
+   "native": {
+    "point": [
+     857.13,
+     368.93600000000004
+    ],
+    "label": "8",
+    "validation_ms": 7.606833,
+    "dispatch_ms": 0.045167,
+    "role": "AXButton",
+    "pending": true
+   },
+   "observation": {
+    "turn_id": 2,
+    "signal": "uncertain"
+   },
+   "latency_ms": 1087.604333,
+   "stats": {
+    "window": 9971,
+    "overwritten_unread": 46,
+    "window_rect": [
+     355,
+     158,
+     674,
+     408
+    ],
+    "frames": 47,
+    "slots": 1,
+    "cpu_seconds": 0.312734,
+    "age_ms": 20.512708,
+    "cached": true
+   }
+  }
+ ],
+ "utc": "2026-12-18T23:42:44.420314+00:00",
+ "initial": {
+  "scale": 2,
+  "window": 9971,
+  "image_pixels": [
+   1348,
+   816
+  ],
+  "frame": "9A78BA00-3A21-48BF-B62E-E72F527CB2DD",
+  "display_id": 1,
+  "display_pixels": [
+   3024,
+   1964
+  ],
+  "app": "com.apple.calculator",
+  "pid": 89886,
+  "display_points": [
+   0,
+   0,
+   1512,
+   982
+  ],
+  "window_points": [
+   355,
+   158,
+   674,
+   408
+  ]
+ },
+ "warmup": {
+  "start_ns": 208968456405083,
+  "setup_ms": 184.328792,
+  "connect_start_ms": 1.218875,
+  "sent_ms": 186.805792,
+  "ttfb_ms": 355.756958,
+  "headers_ms": 356.160167,
+  "full_ms": 358.466125,
+  "status": 200
+ }
+}

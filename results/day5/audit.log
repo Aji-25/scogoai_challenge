@@ -1,0 +1,14 @@
+s5-1-A Click seven. Wait. Click eight. 0>7 None
+s5-2-A Click seven. Wait. Click eight. 0>7 None
+s5-3-A Click seven. Wait. Click eight. 0>7 None
+s5-4-A Click seven. Wait. Click eight. 0>7 None
+s5-5-A Click seven. Wait. Click eight. 0>7 None
+A 25 2354.075209 2926.119458 Counter({'0>7': 15, '0>7>78': 5, '0>0': 5})
+{'fast': 0, 'success': 20, 'calls': 30, 'cancelled': 0, 'known_tokens': 12156, 'unknown_usage': 0, 'wrong': 5, 'stale': 0, 'blocked': 5}
+s5-1-B Click seven. Wait. Click eight. 0>8 ['partial_transcript_changed']
+s5-2-B Click seven. Wait. Click eight. 0>8 ['partial_transcript_changed']
+s5-3-B Click seven. Wait. Click eight. 0>8 ['partial_transcript_changed']
+s5-4-B Click seven. Wait. Click eight. 0>8 ['partial_transcript_changed']
+s5-5-B Click seven. Wait. Click eight. 0>8 ['partial_transcript_changed']
+B 25 988.6045829999998 1661.5510000000004 Counter({'0>7': 10, '0>7>78': 5, '0>0': 5, '0>8': 5})
+{'fast': 8, 'success': 25, 'calls': 35, 'cancelled': 5, 'known_tokens': 12148, 'unknown_usage': 5, 'wrong': 0, 'stale': 0, 'blocked': 5}

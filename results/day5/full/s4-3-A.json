@@ -1,0 +1,275 @@
+{
+ "key": "s4-3-A",
+ "scenario": 4,
+ "rep": 3,
+ "agent": "A",
+ "steps": [
+  {
+   "source": "results/diagnosis/08.pcm",
+   "stage": "validation",
+   "turn_id": 1,
+   "listen_start_ns": 208895377922541,
+   "flux_events": [
+    {
+     "received_ns": 208895798520541,
+     "event": "Update",
+     "sequence": 1,
+     "transcript": "",
+     "audio_end": 0.24,
+     "end_confidence": 0.0044,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208896038355958,
+     "event": "Update",
+     "sequence": 2,
+     "transcript": "",
+     "audio_end": 0.48,
+     "end_confidence": 0.0002,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208896283250916,
+     "event": "Update",
+     "sequence": 3,
+     "transcript": "",
+     "audio_end": 0.72,
+     "end_confidence": 0.0142,
+     "word_confidence": []
+    },
+    {
+     "received_ns": 208896517043083,
+     "event": "StartOfTurn",
+     "sequence": 4,
+     "transcript": "Click",
+     "audio_end": 0.96,
+     "end_confidence": 0.008,
+     "word_confidence": [
+      0.998
+     ]
+    },
+    {
+     "received_ns": 208896759043750,
+     "event": "Update",
+     "sequence": 5,
+     "transcript": "Click the seven",
+     "audio_end": 1.2,
+     "end_confidence": 0.0313,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.5874
+     ]
+    },
+    {
+     "received_ns": 208896998359500,
+     "event": "Update",
+     "sequence": 6,
+     "transcript": "Click the seven",
+     "audio_end": 1.44,
+     "end_confidence": 0.0188,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.9751
+     ]
+    },
+    {
+     "received_ns": 208897238321875,
+     "event": "Update",
+     "sequence": 7,
+     "transcript": "Click the seven button.",
+     "audio_end": 1.6800001,
+     "end_confidence": 0.2029,
+     "word_confidence": [
+      0.9995,
+      1.0,
+      0.9663,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208897477580708,
+     "event": "Update",
+     "sequence": 8,
+     "transcript": "Click the seven button.",
+     "audio_end": 1.9200001,
+     "end_confidence": 0.1857,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.9824,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208897717513375,
+     "event": "Update",
+     "sequence": 9,
+     "transcript": "Click the seven button.",
+     "audio_end": 2.16,
+     "end_confidence": 0.1976,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.9648,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208897877534250,
+     "event": "EagerEndOfTurn",
+     "sequence": 10,
+     "transcript": "Click the seven button.",
+     "audio_end": 2.32,
+     "end_confidence": 0.447,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.9678,
+      1.0
+     ]
+    },
+    {
+     "received_ns": 208897960997416,
+     "event": "EndOfTurn",
+     "sequence": 11,
+     "transcript": "Click the seven button.",
+     "audio_end": 2.4,
+     "end_confidence": 0.5405,
+     "word_confidence": [
+      1.0,
+      1.0,
+      0.9692,
+      1.0
+     ]
+    }
+   ],
+   "voice_reference": "clip_amplitude",
+   "speech_end_ns": 208897067672541,
+   "voice_ms": 893.324875,
+   "audio_seconds": 2.56,
+   "transcript": "Click the seven button.",
+   "capture": {
+    "window_points": [
+     355,
+     158,
+     674,
+     408
+    ],
+    "display_id": 1,
+    "display_pixels": [
+     3024,
+     1964
+    ],
+    "app": "com.apple.calculator",
+    "pid": 89886,
+    "frame": "EF1D3625-3020-42FF-A65A-56162CCE00CB",
+    "scale": 2,
+    "window": 9971,
+    "image_pixels": [
+     1348,
+     816
+    ],
+    "display_points": [
+     0,
+     0,
+     1512,
+     982
+    ]
+   },
+   "capture_ms": 122.251083,
+   "model": "gemini-3.1-flash-lite",
+   "calls": [
+    {
+     "route": "image",
+     "start_ns": 208898083995041,
+     "setup_ms": 0.0,
+     "sent_ms": 101.290209,
+     "ttfb_ms": 1627.555875,
+     "headers_ms": 1628.12525,
+     "full_ms": 1631.195417,
+     "status": 200,
+     "usage": {
+      "promptTokenCount": 373,
+      "candidatesTokenCount": 28,
+      "totalTokenCount": 401,
+      "promptTokensDetails": [
+       {
+        "modality": "IMAGE",
+        "tokenCount": 273
+       },
+       {
+        "modality": "TEXT",
+        "tokenCount": 100
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     "ms": 1631.316375
+    }
+   ],
+   "movement": "(355.0, 158.0)\n0\n",
+   "moved_ms": 160.183875,
+   "model_ms": 1631.628791,
+   "action": {
+    "action": "click",
+    "x": 653,
+    "y": 517,
+    "target": "7"
+   },
+   "completed_ns": 208899717696708,
+   "validation_ms": 1.92325,
+   "click_ms": null,
+   "native": {
+    "validation_ms": 1.92325,
+    "point": [
+     795.1220000000001,
+     368.93600000000004
+    ],
+    "error": "target_moved"
+   },
+   "error": "target_moved",
+   "restore": "(255.0, 158.0)\n0\n"
+  }
+ ],
+ "utc": "2026-12-18T23:41:30.806044+00:00",
+ "initial": {
+  "scale": 2,
+  "display_points": [
+   0,
+   0,
+   1512,
+   982
+  ],
+  "window": 9971,
+  "pid": 89886,
+  "display_id": 1,
+  "window_points": [
+   355,
+   158,
+   674,
+   408
+  ],
+  "display_pixels": [
+   3024,
+   1964
+  ],
+  "image_pixels": [
+   1348,
+   816
+  ],
+  "frame": "2BE74001-4A9B-4CB8-9BF6-A7B2695BA99A",
+  "app": "com.apple.calculator"
+ },
+ "warmup": {
+  "start_ns": 208894851341250,
+  "setup_ms": 172.83891699999998,
+  "connect_start_ms": 1.236791,
+  "sent_ms": 184.161666,
+  "ttfb_ms": 387.737333,
+  "headers_ms": 388.173666,
+  "full_ms": 390.441291,
+  "status": 200
+ }
+}

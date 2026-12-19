@@ -1,0 +1,5 @@
+agent,condition,source,seconds,gemini_calls,audio_s,status
+A,idle,Day 5,61.004708541,0,60.0,no_turn_timeout
+A,video_idle,Day 5,61.005624334,0,60.0,no_turn_timeout
+B,idle,Day 4 redo,61.003048750018934,0,60.0,no_turn_timeout
+B,video_idle,Day 4 redo,61.021066916000564,0,60.0,no_turn_timeout

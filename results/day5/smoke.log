@@ -1,0 +1,14 @@
+s1-1-A None [(2445.209917, None, '7', None)]
+s1-1-B None [(1103.869541, None, '7', None)]
+s2-1-B None [(916.505958, None, '7', None), (729.47425, None, '8', None)]
+s2-1-A None [(2459.563042, None, '7', None), (2695.243834, None, '8', None)]
+s3-1-A None [(2694.053708, None, '7', None)]
+s3-1-B None [(921.813584, None, '7', None)]
+s4-1-B None [(None, 'target_moved', None, 71.059292)]
+s4-1-A None [(None, 'target_moved', None, 187.863667)]
+s5-1-A None [(1840.512542, None, '7', None)]
+s5-1-B None [(1201.407708, None, '8', None)]
+idle A 2.501491666 2.48 0
+idle B 2.501411292 2.24 0
+video_idle A 2.500920125 2.48 0
+video_idle B 2.501160208 2.24 0

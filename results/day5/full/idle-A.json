@@ -1,0 +1,2261 @@
+{
+ "stage": "voice",
+ "turn_id": 1,
+ "listen_start_ns": 208994892843458,
+ "flux_events": [
+  {
+   "received_ns": 208995348593958,
+   "event": "Update",
+   "sequence": 1,
+   "transcript": "",
+   "audio_end": 0.24,
+   "end_confidence": 0.0043,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208995588648666,
+   "event": "Update",
+   "sequence": 2,
+   "transcript": "",
+   "audio_end": 0.48,
+   "end_confidence": 0.0002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208995828347000,
+   "event": "Update",
+   "sequence": 3,
+   "transcript": "",
+   "audio_end": 0.72,
+   "end_confidence": 0.0001,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208996069090666,
+   "event": "Update",
+   "sequence": 4,
+   "transcript": "",
+   "audio_end": 0.96,
+   "end_confidence": 0.0002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208996308862250,
+   "event": "Update",
+   "sequence": 5,
+   "transcript": "",
+   "audio_end": 1.2,
+   "end_confidence": 0.0003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208996548899833,
+   "event": "Update",
+   "sequence": 6,
+   "transcript": "",
+   "audio_end": 1.44,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208996789095958,
+   "event": "Update",
+   "sequence": 7,
+   "transcript": "",
+   "audio_end": 1.6800001,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208997028995041,
+   "event": "Update",
+   "sequence": 8,
+   "transcript": "",
+   "audio_end": 1.9200001,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208997267454166,
+   "event": "Update",
+   "sequence": 9,
+   "transcript": "",
+   "audio_end": 2.16,
+   "end_confidence": 0.0005,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208997468233708,
+   "event": "Update",
+   "sequence": 10,
+   "transcript": "",
+   "audio_end": 2.4,
+   "end_confidence": 0.0005,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208997749230291,
+   "event": "Update",
+   "sequence": 11,
+   "transcript": "",
+   "audio_end": 2.6399999,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208997988396666,
+   "event": "Update",
+   "sequence": 12,
+   "transcript": "",
+   "audio_end": 2.88,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208998228476916,
+   "event": "Update",
+   "sequence": 13,
+   "transcript": "",
+   "audio_end": 3.12,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208998468046708,
+   "event": "Update",
+   "sequence": 14,
+   "transcript": "",
+   "audio_end": 3.3600001,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208998707738083,
+   "event": "Update",
+   "sequence": 15,
+   "transcript": "",
+   "audio_end": 3.6,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208998948810208,
+   "event": "Update",
+   "sequence": 16,
+   "transcript": "",
+   "audio_end": 3.84,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208999148198833,
+   "event": "Update",
+   "sequence": 17,
+   "transcript": "",
+   "audio_end": 4.08,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208999388262416,
+   "event": "Update",
+   "sequence": 18,
+   "transcript": "",
+   "audio_end": 4.32,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208999668519958,
+   "event": "Update",
+   "sequence": 19,
+   "transcript": "",
+   "audio_end": 4.56,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 208999868273916,
+   "event": "Update",
+   "sequence": 20,
+   "transcript": "",
+   "audio_end": 4.8,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209000121945666,
+   "event": "Update",
+   "sequence": 21,
+   "transcript": "",
+   "audio_end": 5.04,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209000388476666,
+   "event": "Update",
+   "sequence": 22,
+   "transcript": "",
+   "audio_end": 5.28,
+   "end_confidence": 0.0004,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209000628835750,
+   "event": "Update",
+   "sequence": 23,
+   "transcript": "",
+   "audio_end": 5.52,
+   "end_confidence": 0.0301,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209000868799000,
+   "event": "Update",
+   "sequence": 24,
+   "transcript": "",
+   "audio_end": 5.76,
+   "end_confidence": 0.0179,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209001108870500,
+   "event": "Update",
+   "sequence": 25,
+   "transcript": "",
+   "audio_end": 6.0,
+   "end_confidence": 0.0132,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209001308646208,
+   "event": "Update",
+   "sequence": 26,
+   "transcript": "",
+   "audio_end": 6.24,
+   "end_confidence": 0.0079,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209001548190583,
+   "event": "Update",
+   "sequence": 27,
+   "transcript": "",
+   "audio_end": 6.48,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209001829095125,
+   "event": "Update",
+   "sequence": 28,
+   "transcript": "",
+   "audio_end": 6.7200003,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209002028885416,
+   "event": "Update",
+   "sequence": 29,
+   "transcript": "",
+   "audio_end": 6.96,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209002268193875,
+   "event": "Update",
+   "sequence": 30,
+   "transcript": "",
+   "audio_end": 7.2,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209002508775666,
+   "event": "Update",
+   "sequence": 31,
+   "transcript": "",
+   "audio_end": 7.44,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209002788275750,
+   "event": "Update",
+   "sequence": 32,
+   "transcript": "",
+   "audio_end": 7.68,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209003027829958,
+   "event": "Update",
+   "sequence": 33,
+   "transcript": "",
+   "audio_end": 7.92,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209003270808416,
+   "event": "Update",
+   "sequence": 34,
+   "transcript": "",
+   "audio_end": 8.16,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209003509139000,
+   "event": "Update",
+   "sequence": 35,
+   "transcript": "",
+   "audio_end": 8.4,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209003748245125,
+   "event": "Update",
+   "sequence": 36,
+   "transcript": "",
+   "audio_end": 8.64,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209003988451916,
+   "event": "Update",
+   "sequence": 37,
+   "transcript": "",
+   "audio_end": 8.88,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209004228753625,
+   "event": "Update",
+   "sequence": 38,
+   "transcript": "",
+   "audio_end": 9.12,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209004470243791,
+   "event": "Update",
+   "sequence": 39,
+   "transcript": "",
+   "audio_end": 9.36,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209004710830875,
+   "event": "Update",
+   "sequence": 40,
+   "transcript": "",
+   "audio_end": 9.6,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209004949097208,
+   "event": "Update",
+   "sequence": 41,
+   "transcript": "",
+   "audio_end": 9.84,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209005188104500,
+   "event": "Update",
+   "sequence": 42,
+   "transcript": "",
+   "audio_end": 10.08,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209005429955875,
+   "event": "Update",
+   "sequence": 43,
+   "transcript": "",
+   "audio_end": 10.32,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209005668708333,
+   "event": "Update",
+   "sequence": 44,
+   "transcript": "",
+   "audio_end": 10.56,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209005910487375,
+   "event": "Update",
+   "sequence": 45,
+   "transcript": "",
+   "audio_end": 10.8,
+   "end_confidence": 0.0709,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209006149732208,
+   "event": "Update",
+   "sequence": 46,
+   "transcript": "",
+   "audio_end": 11.04,
+   "end_confidence": 0.0495,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209006390757166,
+   "event": "Update",
+   "sequence": 47,
+   "transcript": "",
+   "audio_end": 11.28,
+   "end_confidence": 0.0315,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209006630955083,
+   "event": "Update",
+   "sequence": 48,
+   "transcript": "",
+   "audio_end": 11.52,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209006871339000,
+   "event": "Update",
+   "sequence": 49,
+   "transcript": "",
+   "audio_end": 11.76,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209007108773333,
+   "event": "Update",
+   "sequence": 50,
+   "transcript": "",
+   "audio_end": 12.0,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209007350087416,
+   "event": "Update",
+   "sequence": 51,
+   "transcript": "",
+   "audio_end": 12.24,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209007589181333,
+   "event": "Update",
+   "sequence": 52,
+   "transcript": "",
+   "audio_end": 12.48,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209007829086208,
+   "event": "Update",
+   "sequence": 53,
+   "transcript": "",
+   "audio_end": 12.72,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209008070524875,
+   "event": "Update",
+   "sequence": 54,
+   "transcript": "",
+   "audio_end": 12.96,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209008311068541,
+   "event": "Update",
+   "sequence": 55,
+   "transcript": "",
+   "audio_end": 13.2,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209008548980125,
+   "event": "Update",
+   "sequence": 56,
+   "transcript": "",
+   "audio_end": 13.44,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209008791039833,
+   "event": "Update",
+   "sequence": 57,
+   "transcript": "",
+   "audio_end": 13.68,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209009030471750,
+   "event": "Update",
+   "sequence": 58,
+   "transcript": "",
+   "audio_end": 13.92,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209009270914958,
+   "event": "Update",
+   "sequence": 59,
+   "transcript": "",
+   "audio_end": 14.16,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209009510841875,
+   "event": "Update",
+   "sequence": 60,
+   "transcript": "",
+   "audio_end": 14.4,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209009750701541,
+   "event": "Update",
+   "sequence": 61,
+   "transcript": "",
+   "audio_end": 14.64,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209009990682541,
+   "event": "Update",
+   "sequence": 62,
+   "transcript": "",
+   "audio_end": 14.88,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209010228295166,
+   "event": "Update",
+   "sequence": 63,
+   "transcript": "",
+   "audio_end": 15.12,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209010471013416,
+   "event": "Update",
+   "sequence": 64,
+   "transcript": "",
+   "audio_end": 15.36,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209010708787458,
+   "event": "Update",
+   "sequence": 65,
+   "transcript": "",
+   "audio_end": 15.6,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209010949080125,
+   "event": "Update",
+   "sequence": 66,
+   "transcript": "",
+   "audio_end": 15.84,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209011190977625,
+   "event": "Update",
+   "sequence": 67,
+   "transcript": "",
+   "audio_end": 16.08,
+   "end_confidence": 0.071,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209011388564041,
+   "event": "Update",
+   "sequence": 68,
+   "transcript": "",
+   "audio_end": 16.32,
+   "end_confidence": 0.0493,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209011669139250,
+   "event": "Update",
+   "sequence": 69,
+   "transcript": "",
+   "audio_end": 16.56,
+   "end_confidence": 0.0315,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209011909037000,
+   "event": "Update",
+   "sequence": 70,
+   "transcript": "",
+   "audio_end": 16.8,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209012148435916,
+   "event": "Update",
+   "sequence": 71,
+   "transcript": "",
+   "audio_end": 17.04,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209012390628333,
+   "event": "Update",
+   "sequence": 72,
+   "transcript": "",
+   "audio_end": 17.28,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209012588645208,
+   "event": "Update",
+   "sequence": 73,
+   "transcript": "",
+   "audio_end": 17.52,
+   "end_confidence": 0.0019,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209012869157333,
+   "event": "Update",
+   "sequence": 74,
+   "transcript": "",
+   "audio_end": 17.76,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209013110006291,
+   "event": "Update",
+   "sequence": 75,
+   "transcript": "",
+   "audio_end": 18.0,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209013350623000,
+   "event": "Update",
+   "sequence": 76,
+   "transcript": "",
+   "audio_end": 18.24,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209013588955291,
+   "event": "Update",
+   "sequence": 77,
+   "transcript": "",
+   "audio_end": 18.48,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209013831200750,
+   "event": "Update",
+   "sequence": 78,
+   "transcript": "",
+   "audio_end": 18.72,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209014069088791,
+   "event": "Update",
+   "sequence": 79,
+   "transcript": "",
+   "audio_end": 18.96,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209014309003916,
+   "event": "Update",
+   "sequence": 80,
+   "transcript": "",
+   "audio_end": 19.2,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209014547548875,
+   "event": "Update",
+   "sequence": 81,
+   "transcript": "",
+   "audio_end": 19.44,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209014790982583,
+   "event": "Update",
+   "sequence": 82,
+   "transcript": "",
+   "audio_end": 19.68,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209015028316916,
+   "event": "Update",
+   "sequence": 83,
+   "transcript": "",
+   "audio_end": 19.92,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209015228039458,
+   "event": "Update",
+   "sequence": 84,
+   "transcript": "",
+   "audio_end": 20.16,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209015512255208,
+   "event": "Update",
+   "sequence": 85,
+   "transcript": "",
+   "audio_end": 20.4,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209015710517375,
+   "event": "Update",
+   "sequence": 86,
+   "transcript": "",
+   "audio_end": 20.64,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209015988995708,
+   "event": "Update",
+   "sequence": 87,
+   "transcript": "",
+   "audio_end": 20.88,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209016190905375,
+   "event": "Update",
+   "sequence": 88,
+   "transcript": "",
+   "audio_end": 21.12,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209016471303333,
+   "event": "Update",
+   "sequence": 89,
+   "transcript": "",
+   "audio_end": 21.36,
+   "end_confidence": 0.0712,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209016709478750,
+   "event": "Update",
+   "sequence": 90,
+   "transcript": "",
+   "audio_end": 21.6,
+   "end_confidence": 0.0496,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209016950796875,
+   "event": "Update",
+   "sequence": 91,
+   "transcript": "",
+   "audio_end": 21.84,
+   "end_confidence": 0.0316,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209017190884750,
+   "event": "Update",
+   "sequence": 92,
+   "transcript": "",
+   "audio_end": 22.08,
+   "end_confidence": 0.0135,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209017390744333,
+   "event": "Update",
+   "sequence": 93,
+   "transcript": "",
+   "audio_end": 22.32,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209017668920250,
+   "event": "Update",
+   "sequence": 94,
+   "transcript": "",
+   "audio_end": 22.56,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209017910734291,
+   "event": "Update",
+   "sequence": 95,
+   "transcript": "",
+   "audio_end": 22.8,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209018148796041,
+   "event": "Update",
+   "sequence": 96,
+   "transcript": "",
+   "audio_end": 23.04,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209018388517208,
+   "event": "Update",
+   "sequence": 97,
+   "transcript": "",
+   "audio_end": 23.28,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209018630539666,
+   "event": "Update",
+   "sequence": 98,
+   "transcript": "",
+   "audio_end": 23.52,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209018868874416,
+   "event": "Update",
+   "sequence": 99,
+   "transcript": "",
+   "audio_end": 23.76,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209019110907541,
+   "event": "Update",
+   "sequence": 100,
+   "transcript": "",
+   "audio_end": 24.0,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209019348830916,
+   "event": "Update",
+   "sequence": 101,
+   "transcript": "",
+   "audio_end": 24.24,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209019590851416,
+   "event": "Update",
+   "sequence": 102,
+   "transcript": "",
+   "audio_end": 24.48,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209019842234416,
+   "event": "Update",
+   "sequence": 103,
+   "transcript": "",
+   "audio_end": 24.72,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209020070952208,
+   "event": "Update",
+   "sequence": 104,
+   "transcript": "",
+   "audio_end": 24.96,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209020310826708,
+   "event": "Update",
+   "sequence": 105,
+   "transcript": "",
+   "audio_end": 25.2,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209020550899333,
+   "event": "Update",
+   "sequence": 106,
+   "transcript": "",
+   "audio_end": 25.44,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209020790147666,
+   "event": "Update",
+   "sequence": 107,
+   "transcript": "",
+   "audio_end": 25.68,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209020990992125,
+   "event": "Update",
+   "sequence": 108,
+   "transcript": "",
+   "audio_end": 25.92,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209021268632250,
+   "event": "Update",
+   "sequence": 109,
+   "transcript": "",
+   "audio_end": 26.16,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209021511302541,
+   "event": "Update",
+   "sequence": 110,
+   "transcript": "",
+   "audio_end": 26.4,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209021748185875,
+   "event": "Update",
+   "sequence": 111,
+   "transcript": "",
+   "audio_end": 26.64,
+   "end_confidence": 0.0709,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209021990642083,
+   "event": "Update",
+   "sequence": 112,
+   "transcript": "",
+   "audio_end": 26.88,
+   "end_confidence": 0.0495,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209022230636166,
+   "event": "Update",
+   "sequence": 113,
+   "transcript": "",
+   "audio_end": 27.12,
+   "end_confidence": 0.0315,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209022429909041,
+   "event": "Update",
+   "sequence": 114,
+   "transcript": "",
+   "audio_end": 27.36,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209022670928833,
+   "event": "Update",
+   "sequence": 115,
+   "transcript": "",
+   "audio_end": 27.6,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209022910703041,
+   "event": "Update",
+   "sequence": 116,
+   "transcript": "",
+   "audio_end": 27.84,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209023147926291,
+   "event": "Update",
+   "sequence": 117,
+   "transcript": "",
+   "audio_end": 28.08,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209023390567375,
+   "event": "Update",
+   "sequence": 118,
+   "transcript": "",
+   "audio_end": 28.32,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209023670792875,
+   "event": "Update",
+   "sequence": 119,
+   "transcript": "",
+   "audio_end": 28.56,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209023910557500,
+   "event": "Update",
+   "sequence": 120,
+   "transcript": "",
+   "audio_end": 28.8,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209024110635041,
+   "event": "Update",
+   "sequence": 121,
+   "transcript": "",
+   "audio_end": 29.04,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209024390723416,
+   "event": "Update",
+   "sequence": 122,
+   "transcript": "",
+   "audio_end": 29.28,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209024630333958,
+   "event": "Update",
+   "sequence": 123,
+   "transcript": "",
+   "audio_end": 29.52,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209024830375708,
+   "event": "Update",
+   "sequence": 124,
+   "transcript": "",
+   "audio_end": 29.76,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209025110768250,
+   "event": "Update",
+   "sequence": 125,
+   "transcript": "",
+   "audio_end": 30.0,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209025310746458,
+   "event": "Update",
+   "sequence": 126,
+   "transcript": "",
+   "audio_end": 30.24,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209025590854041,
+   "event": "Update",
+   "sequence": 127,
+   "transcript": "",
+   "audio_end": 30.48,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209025829388250,
+   "event": "Update",
+   "sequence": 128,
+   "transcript": "",
+   "audio_end": 30.72,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209026070024375,
+   "event": "Update",
+   "sequence": 129,
+   "transcript": "",
+   "audio_end": 30.96,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209026310853541,
+   "event": "Update",
+   "sequence": 130,
+   "transcript": "",
+   "audio_end": 31.2,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209026548967791,
+   "event": "Update",
+   "sequence": 131,
+   "transcript": "",
+   "audio_end": 31.44,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209026791209416,
+   "event": "Update",
+   "sequence": 132,
+   "transcript": "",
+   "audio_end": 31.68,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209027035923625,
+   "event": "Update",
+   "sequence": 133,
+   "transcript": "",
+   "audio_end": 31.92,
+   "end_confidence": 0.071,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209027270732458,
+   "event": "Update",
+   "sequence": 134,
+   "transcript": "",
+   "audio_end": 32.16,
+   "end_confidence": 0.0495,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209027510887041,
+   "event": "Update",
+   "sequence": 135,
+   "transcript": "",
+   "audio_end": 32.4,
+   "end_confidence": 0.0314,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209027748945208,
+   "event": "Update",
+   "sequence": 136,
+   "transcript": "",
+   "audio_end": 32.64,
+   "end_confidence": 0.0135,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209027990951500,
+   "event": "Update",
+   "sequence": 137,
+   "transcript": "",
+   "audio_end": 32.88,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209028188385291,
+   "event": "Update",
+   "sequence": 138,
+   "transcript": "",
+   "audio_end": 33.12,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209028428061833,
+   "event": "Update",
+   "sequence": 139,
+   "transcript": "",
+   "audio_end": 33.36,
+   "end_confidence": 0.0019,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209028710690041,
+   "event": "Update",
+   "sequence": 140,
+   "transcript": "",
+   "audio_end": 33.6,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209028948705958,
+   "event": "Update",
+   "sequence": 141,
+   "transcript": "",
+   "audio_end": 33.84,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209029190898750,
+   "event": "Update",
+   "sequence": 142,
+   "transcript": "",
+   "audio_end": 34.08,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209029430804875,
+   "event": "Update",
+   "sequence": 143,
+   "transcript": "",
+   "audio_end": 34.32,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209029670951708,
+   "event": "Update",
+   "sequence": 144,
+   "transcript": "",
+   "audio_end": 34.56,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209029911361708,
+   "event": "Update",
+   "sequence": 145,
+   "transcript": "",
+   "audio_end": 34.8,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209030150780625,
+   "event": "Update",
+   "sequence": 146,
+   "transcript": "",
+   "audio_end": 35.04,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209030397317041,
+   "event": "Update",
+   "sequence": 147,
+   "transcript": "",
+   "audio_end": 35.28,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209030630951541,
+   "event": "Update",
+   "sequence": 148,
+   "transcript": "",
+   "audio_end": 35.52,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209030870628541,
+   "event": "Update",
+   "sequence": 149,
+   "transcript": "",
+   "audio_end": 35.76,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209031110811916,
+   "event": "Update",
+   "sequence": 150,
+   "transcript": "",
+   "audio_end": 36.0,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209031309791666,
+   "event": "Update",
+   "sequence": 151,
+   "transcript": "",
+   "audio_end": 36.24,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209031597410208,
+   "event": "Update",
+   "sequence": 152,
+   "transcript": "",
+   "audio_end": 36.48,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209031830219041,
+   "event": "Update",
+   "sequence": 153,
+   "transcript": "",
+   "audio_end": 36.72,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209032070860250,
+   "event": "Update",
+   "sequence": 154,
+   "transcript": "",
+   "audio_end": 36.96,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209032316907791,
+   "event": "Update",
+   "sequence": 155,
+   "transcript": "",
+   "audio_end": 37.2,
+   "end_confidence": 0.071,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209032548246000,
+   "event": "Update",
+   "sequence": 156,
+   "transcript": "",
+   "audio_end": 37.44,
+   "end_confidence": 0.0495,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209032790525958,
+   "event": "Update",
+   "sequence": 157,
+   "transcript": "",
+   "audio_end": 37.68,
+   "end_confidence": 0.0314,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209033029113875,
+   "event": "Update",
+   "sequence": 158,
+   "transcript": "",
+   "audio_end": 37.92,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209033270934250,
+   "event": "Update",
+   "sequence": 159,
+   "transcript": "",
+   "audio_end": 38.16,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209033510759458,
+   "event": "Update",
+   "sequence": 160,
+   "transcript": "",
+   "audio_end": 38.4,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209033751041208,
+   "event": "Update",
+   "sequence": 161,
+   "transcript": "",
+   "audio_end": 38.64,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209033990726916,
+   "event": "Update",
+   "sequence": 162,
+   "transcript": "",
+   "audio_end": 38.88,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209034230937583,
+   "event": "Update",
+   "sequence": 163,
+   "transcript": "",
+   "audio_end": 39.12,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209034468193750,
+   "event": "Update",
+   "sequence": 164,
+   "transcript": "",
+   "audio_end": 39.36,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209034667616125,
+   "event": "Update",
+   "sequence": 165,
+   "transcript": "",
+   "audio_end": 39.6,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209034948709375,
+   "event": "Update",
+   "sequence": 166,
+   "transcript": "",
+   "audio_end": 39.84,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209035188856375,
+   "event": "Update",
+   "sequence": 167,
+   "transcript": "",
+   "audio_end": 40.08,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209035430568083,
+   "event": "Update",
+   "sequence": 168,
+   "transcript": "",
+   "audio_end": 40.32,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209035670607875,
+   "event": "Update",
+   "sequence": 169,
+   "transcript": "",
+   "audio_end": 40.56,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209035870485500,
+   "event": "Update",
+   "sequence": 170,
+   "transcript": "",
+   "audio_end": 40.8,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209036150060000,
+   "event": "Update",
+   "sequence": 171,
+   "transcript": "",
+   "audio_end": 41.04,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209036350809458,
+   "event": "Update",
+   "sequence": 172,
+   "transcript": "",
+   "audio_end": 41.28,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209036630820041,
+   "event": "Update",
+   "sequence": 173,
+   "transcript": "",
+   "audio_end": 41.52,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209036871316958,
+   "event": "Update",
+   "sequence": 174,
+   "transcript": "",
+   "audio_end": 41.76,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209037110791666,
+   "event": "Update",
+   "sequence": 175,
+   "transcript": "",
+   "audio_end": 42.0,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209037350901416,
+   "event": "Update",
+   "sequence": 176,
+   "transcript": "",
+   "audio_end": 42.24,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209037550490208,
+   "event": "Update",
+   "sequence": 177,
+   "transcript": "",
+   "audio_end": 42.48,
+   "end_confidence": 0.071,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209037831019583,
+   "event": "Update",
+   "sequence": 178,
+   "transcript": "",
+   "audio_end": 42.72,
+   "end_confidence": 0.0494,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209038071038125,
+   "event": "Update",
+   "sequence": 179,
+   "transcript": "",
+   "audio_end": 42.96,
+   "end_confidence": 0.0314,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209038310924041,
+   "event": "Update",
+   "sequence": 180,
+   "transcript": "",
+   "audio_end": 43.2,
+   "end_confidence": 0.0135,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209038508176541,
+   "event": "Update",
+   "sequence": 181,
+   "transcript": "",
+   "audio_end": 43.44,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209038797296625,
+   "event": "Update",
+   "sequence": 182,
+   "transcript": "",
+   "audio_end": 43.68,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209039029016041,
+   "event": "Update",
+   "sequence": 183,
+   "transcript": "",
+   "audio_end": 43.92,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209039269036833,
+   "event": "Update",
+   "sequence": 184,
+   "transcript": "",
+   "audio_end": 44.16,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209039470728208,
+   "event": "Update",
+   "sequence": 185,
+   "transcript": "",
+   "audio_end": 44.4,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209039750129333,
+   "event": "Update",
+   "sequence": 186,
+   "transcript": "",
+   "audio_end": 44.64,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209039990929333,
+   "event": "Update",
+   "sequence": 187,
+   "transcript": "",
+   "audio_end": 44.88,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209040230984083,
+   "event": "Update",
+   "sequence": 188,
+   "transcript": "",
+   "audio_end": 45.12,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209040428509000,
+   "event": "Update",
+   "sequence": 189,
+   "transcript": "",
+   "audio_end": 45.36,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209040710298583,
+   "event": "Update",
+   "sequence": 190,
+   "transcript": "",
+   "audio_end": 45.6,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209040948872375,
+   "event": "Update",
+   "sequence": 191,
+   "transcript": "",
+   "audio_end": 45.84,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209041190938083,
+   "event": "Update",
+   "sequence": 192,
+   "transcript": "",
+   "audio_end": 46.08,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209041430657875,
+   "event": "Update",
+   "sequence": 193,
+   "transcript": "",
+   "audio_end": 46.32,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209041628799916,
+   "event": "Update",
+   "sequence": 194,
+   "transcript": "",
+   "audio_end": 46.56,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209041868673291,
+   "event": "Update",
+   "sequence": 195,
+   "transcript": "",
+   "audio_end": 46.8,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209042110874958,
+   "event": "Update",
+   "sequence": 196,
+   "transcript": "",
+   "audio_end": 47.04,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209042348804625,
+   "event": "Update",
+   "sequence": 197,
+   "transcript": "",
+   "audio_end": 47.28,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209042628469666,
+   "event": "Update",
+   "sequence": 198,
+   "transcript": "",
+   "audio_end": 47.52,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209042827579250,
+   "event": "Update",
+   "sequence": 199,
+   "transcript": "",
+   "audio_end": 47.76,
+   "end_confidence": 0.0709,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209043108847916,
+   "event": "Update",
+   "sequence": 200,
+   "transcript": "",
+   "audio_end": 48.0,
+   "end_confidence": 0.0495,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209043348263583,
+   "event": "Update",
+   "sequence": 201,
+   "transcript": "",
+   "audio_end": 48.24,
+   "end_confidence": 0.0314,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209043590658500,
+   "event": "Update",
+   "sequence": 202,
+   "transcript": "",
+   "audio_end": 48.48,
+   "end_confidence": 0.0135,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209043788131958,
+   "event": "Update",
+   "sequence": 203,
+   "transcript": "",
+   "audio_end": 48.72,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209044068662750,
+   "event": "Update",
+   "sequence": 204,
+   "transcript": "",
+   "audio_end": 48.96,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209044308672750,
+   "event": "Update",
+   "sequence": 205,
+   "transcript": "",
+   "audio_end": 49.2,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209044510573666,
+   "event": "Update",
+   "sequence": 206,
+   "transcript": "",
+   "audio_end": 49.44,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209044757365666,
+   "event": "Update",
+   "sequence": 207,
+   "transcript": "",
+   "audio_end": 49.68,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209045028759083,
+   "event": "Update",
+   "sequence": 208,
+   "transcript": "",
+   "audio_end": 49.92,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209045269151541,
+   "event": "Update",
+   "sequence": 209,
+   "transcript": "",
+   "audio_end": 50.16,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209045467930875,
+   "event": "Update",
+   "sequence": 210,
+   "transcript": "",
+   "audio_end": 50.4,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209045708932125,
+   "event": "Update",
+   "sequence": 211,
+   "transcript": "",
+   "audio_end": 50.64,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209045988987333,
+   "event": "Update",
+   "sequence": 212,
+   "transcript": "",
+   "audio_end": 50.88,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209046229131458,
+   "event": "Update",
+   "sequence": 213,
+   "transcript": "",
+   "audio_end": 51.12,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209046431961708,
+   "event": "Update",
+   "sequence": 214,
+   "transcript": "",
+   "audio_end": 51.36,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209046668341041,
+   "event": "Update",
+   "sequence": 215,
+   "transcript": "",
+   "audio_end": 51.6,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209046949164375,
+   "event": "Update",
+   "sequence": 216,
+   "transcript": "",
+   "audio_end": 51.84,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209047188463375,
+   "event": "Update",
+   "sequence": 217,
+   "transcript": "",
+   "audio_end": 52.08,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209047428374500,
+   "event": "Update",
+   "sequence": 218,
+   "transcript": "",
+   "audio_end": 52.32,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209047628072291,
+   "event": "Update",
+   "sequence": 219,
+   "transcript": "",
+   "audio_end": 52.56,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209047910967750,
+   "event": "Update",
+   "sequence": 220,
+   "transcript": "",
+   "audio_end": 52.8,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209048148185333,
+   "event": "Update",
+   "sequence": 221,
+   "transcript": "",
+   "audio_end": 53.04,
+   "end_confidence": 0.0709,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209048390732291,
+   "event": "Update",
+   "sequence": 222,
+   "transcript": "",
+   "audio_end": 53.28,
+   "end_confidence": 0.0496,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209048630406666,
+   "event": "Update",
+   "sequence": 223,
+   "transcript": "",
+   "audio_end": 53.52,
+   "end_confidence": 0.0316,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209048869128541,
+   "event": "Update",
+   "sequence": 224,
+   "transcript": "",
+   "audio_end": 53.76,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209049068531333,
+   "event": "Update",
+   "sequence": 225,
+   "transcript": "",
+   "audio_end": 54.0,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209049350599958,
+   "event": "Update",
+   "sequence": 226,
+   "transcript": "",
+   "audio_end": 54.24,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209049551115583,
+   "event": "Update",
+   "sequence": 227,
+   "transcript": "",
+   "audio_end": 54.48,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209049829108333,
+   "event": "Update",
+   "sequence": 228,
+   "transcript": "",
+   "audio_end": 54.72,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209050070845541,
+   "event": "Update",
+   "sequence": 229,
+   "transcript": "",
+   "audio_end": 54.96,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209050270596708,
+   "event": "Update",
+   "sequence": 230,
+   "transcript": "",
+   "audio_end": 55.2,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209050548221750,
+   "event": "Update",
+   "sequence": 231,
+   "transcript": "",
+   "audio_end": 55.44,
+   "end_confidence": 0.0013,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209050791515666,
+   "event": "Update",
+   "sequence": 232,
+   "transcript": "",
+   "audio_end": 55.68,
+   "end_confidence": 0.0012,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209051030587208,
+   "event": "Update",
+   "sequence": 233,
+   "transcript": "",
+   "audio_end": 55.92,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209051228056791,
+   "event": "Update",
+   "sequence": 234,
+   "transcript": "",
+   "audio_end": 56.16,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209051510390541,
+   "event": "Update",
+   "sequence": 235,
+   "transcript": "",
+   "audio_end": 56.4,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209051711164500,
+   "event": "Update",
+   "sequence": 236,
+   "transcript": "",
+   "audio_end": 56.64,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209051990665125,
+   "event": "Update",
+   "sequence": 237,
+   "transcript": "",
+   "audio_end": 56.88,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209052228468583,
+   "event": "Update",
+   "sequence": 238,
+   "transcript": "",
+   "audio_end": 57.12,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209052468975125,
+   "event": "Update",
+   "sequence": 239,
+   "transcript": "",
+   "audio_end": 57.36,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209052668980708,
+   "event": "Update",
+   "sequence": 240,
+   "transcript": "",
+   "audio_end": 57.6,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209052950419166,
+   "event": "Update",
+   "sequence": 241,
+   "transcript": "",
+   "audio_end": 57.84,
+   "end_confidence": 0.0009,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209053191027208,
+   "event": "Update",
+   "sequence": 242,
+   "transcript": "",
+   "audio_end": 58.08,
+   "end_confidence": 0.0007,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209053430857083,
+   "event": "Update",
+   "sequence": 243,
+   "transcript": "",
+   "audio_end": 58.32,
+   "end_confidence": 0.071,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209053670667458,
+   "event": "Update",
+   "sequence": 244,
+   "transcript": "",
+   "audio_end": 58.56,
+   "end_confidence": 0.0496,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209053910422500,
+   "event": "Update",
+   "sequence": 245,
+   "transcript": "",
+   "audio_end": 58.8,
+   "end_confidence": 0.0315,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209054148886791,
+   "event": "Update",
+   "sequence": 246,
+   "transcript": "",
+   "audio_end": 59.04,
+   "end_confidence": 0.0136,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209054390103958,
+   "event": "Update",
+   "sequence": 247,
+   "transcript": "",
+   "audio_end": 59.28,
+   "end_confidence": 0.0044,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209054590724000,
+   "event": "Update",
+   "sequence": 248,
+   "transcript": "",
+   "audio_end": 59.52,
+   "end_confidence": 0.003,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209054868896958,
+   "event": "Update",
+   "sequence": 249,
+   "transcript": "",
+   "audio_end": 59.76,
+   "end_confidence": 0.002,
+   "word_confidence": []
+  },
+  {
+   "received_ns": 209055083950333,
+   "event": "Update",
+   "sequence": 250,
+   "transcript": "",
+   "audio_end": 60.0,
+   "end_confidence": 0.0015,
+   "word_confidence": []
+  }
+ ],
+ "audio_seconds": 60.0,
+ "status": "no_turn_timeout",
+ "seconds": 61.004708541,
+ "gemini_calls": 0
+}

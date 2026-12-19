@@ -1,0 +1,66 @@
+native/Actions.swift: OK
+native/Capture.swift: OK
+native/Controls.swift: OK
+native/Helper.swift: OK
+native/Reliability.swift: OK
+native/Stream.swift: OK
+agent_a.py: OK
+agent_b.py: OK
+flux.py: OK
+gemini.py: OK
+.build/helper: OK
+results/diagnosis/08.pcm: OK
+results/day3/eight.pcm: OK
+results/day3/correct.pcm: OK
+s1-1-A None [(2513.00725, None, '7', None)]
+s1-1-B None [(904.435209, None, '7', None)]
+s1-2-B None [(920.663917, None, '7', None)]
+s1-2-A None [(2366.495833, None, '7', None)]
+s1-3-A None [(2831.357125, None, '7', None)]
+s1-3-B None [(1173.798917, None, '7', None)]
+s1-4-B None [(1297.289167, None, '7', None)]
+s1-4-A None [(2647.726709, None, '7', None)]
+s1-5-A None [(2359.966708, None, '7', None)]
+s1-5-B None [(957.166459, None, '7', None)]
+s2-1-B None [(988.604583, None, '7', None), (731.825459, None, '8', None)]
+s2-1-A None [(2329.159416, None, '7', None), (2029.783167, None, '8', None)]
+s2-2-A None [(2191.181917, None, '7', None), (2022.398666, None, '8', None)]
+s2-2-B None [(923.183542, None, '7', None), (940.251, None, '8', None)]
+s2-3-B None [(1313.619625, None, '7', None), (974.816542, None, '8', None)]
+s2-3-A None [(2354.075209, None, '7', None), (2259.985542, None, '8', None)]
+s2-4-A None [(3051.297083, None, '7', None), (2240.774708, None, '8', None)]
+s2-4-B None [(905.542458, None, '7', None), (1343.9175, None, '8', None)]
+s2-5-B None [(918.673792, None, '7', None), (1336.614083, None, '8', None)]
+s2-5-A None [(2408.634583, None, '7', None), (2100.305208, None, '8', None)]
+s3-1-A None [(2512.854125, None, '7', None)]
+s3-1-B None [(1533.807667, None, '7', None)]
+s3-2-B None [(909.571542, None, '7', None)]
+s3-2-A None [(2926.119458, None, '7', None)]
+s3-3-A None [(2207.083542, None, '7', None)]
+s3-3-B None [(894.670333, None, '7', None)]
+s3-4-B None [(1012.441041, None, '7', None)]
+s3-4-A None [(2502.143375, None, '7', None)]
+s3-5-A None [(2458.099375, None, '7', None)]
+s3-5-B None [(901.788167, None, '7', None)]
+s4-1-B None [(None, 'target_moved', None, 70.087375)]
+s4-1-A None [(None, 'target_moved', None, 164.33)]
+s4-2-A None [(None, 'target_moved', None, 181.228333)]
+s4-2-B None [(None, 'target_moved', None, 77.814959)]
+s4-3-B None [(None, 'target_moved', None, 65.764041)]
+s4-3-A None [(None, 'target_moved', None, 160.183875)]
+s4-4-A None [(None, 'target_moved', None, 183.403833)]
+s4-4-B None [(None, 'target_moved', None, 70.885708)]
+s4-5-B None [(None, 'target_moved', None, 69.469083)]
+s4-5-A None [(None, 'target_moved', None, 168.435792)]
+s5-1-A None [(1958.057208, None, '7', None)]
+s5-1-B None [(1661.551, None, '8', None)]
+s5-2-B None [(1560.967792, None, '8', None)]
+s5-2-A None [(2750.88925, None, '7', None)]
+s5-3-A None [(1659.861208, None, '7', None)]
+s5-3-B None [(2240.446375, None, '8', None)]
+s5-4-B None [(1087.604333, None, '8', None)]
+s5-4-A None [(1782.998583, None, '7', None)]
+s5-5-A None [(2122.821875, None, '7', None)]
+s5-5-B None [(1273.801625, None, '8', None)]
+idle A 61.004708541 60.0 0
+video_idle A 61.005624334 60.0 0

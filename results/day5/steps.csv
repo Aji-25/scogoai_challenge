@@ -1,0 +1,61 @@
+key,agent,scenario,step,clip,transcript,stage,turn,voice_ms,map_ms,capture_ms,model_ms,validation_ms,dispatch_ms,latency_ms,target,error,moved_ms,first_byte_ms,reason,routes,calls,audio_s
+s1-1-A,A,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,888.697042,,119.975917,1455.401125,47.217625,0.349791,2513.00725,7,,,1452.779208,,image,1,2.56
+s1-1-B,B,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,895.253875,40.464709,,523.217375,8.008709,0.062167,904.435209,7,,,520.922583,,map,1,2.56
+s1-2-A,A,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,888.611708,,120.242417,1306.893334,48.886125,0.455375,2366.495833,7,,,1304.924,,image,1,2.56
+s1-2-B,B,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,905.307458,43.897833,,529.948625,14.334292,0.044625,920.663917,7,,,527.983125,,map,1,2.56
+s1-3-A,A,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,896.808625,,119.279875,1766.537167,46.88775,0.29075,2831.357125,7,,,1763.903083,,image,1,2.56
+s1-3-B,B,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,898.519584,41.154458,,987.629459,6.92,0.046041,1173.798917,7,,,985.060542,,map,1,2.56
+s1-4-A,A,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,889.557375,,122.982709,1587.589291,45.856583,0.245333,2647.726709,7,,,1585.099,,image,1,2.56
+s1-4-B,B,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,904.933042,41.185291,,1096.433375,6.771167,0.032292,1297.289167,7,,,1094.049125,,map,1,2.56
+s1-5-A,A,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,889.624291,,131.4875,1290.037917,47.285583,0.285541,2359.966708,7,,,1287.343875,,image,1,2.56
+s1-5-B,B,1,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,897.506375,43.836375,,770.490625,6.902625,0.044833,957.166459,7,,,768.776041,,map,1,2.56
+s2-1-A,A,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,892.099875,,128.247333,1259.170333,48.014583,0.409625,2329.159416,7,,,1256.520583,,image,1,2.56
+s2-1-A,A,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,605.929,,115.590708,1298.716375,8.200583,0.054875,2029.783167,8,,,1296.001791,,image,1,2.16
+s2-1-B,B,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,903.80225,41.617,,796.199208,6.263875,0.041167,988.604583,7,,,792.963667,,map,1,2.56
+s2-1-B,B,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,637.832167,22.609167,,564.383958,7.365375,0.340833,731.825459,8,,,561.646625,,map,1,2.16
+s2-2-A,A,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,918.787042,,122.282291,1102.956167,45.454292,0.410291,2191.181917,7,,,1100.608084,,image,1,2.56
+s2-2-A,A,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,605.3145,,127.714292,1281.867459,6.302542,0.145417,2022.398666,8,,,1279.159667,,image,1,2.16
+s2-2-B,B,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,901.516084,40.350958,,731.370708,8.109375,0.037417,923.183542,7,,,729.000875,,map,1,2.56
+s2-2-B,B,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,655.25325,22.469834,,782.5965,7.493833,0.411375,940.251,8,,,779.721833,,map,1,2.16
+s2-3-A,A,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,889.663417,,122.121333,1294.353708,46.006542,0.320208,2354.075209,7,,,1291.6945,,image,1,2.56
+s2-3-A,A,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,617.867292,,120.871792,1512.186084,7.703167,0.046917,2259.985542,8,,,1509.412875,,image,1,2.16
+s2-3-B,B,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,901.721875,40.792333,,1126.168167,7.119458,0.039167,1313.619625,7,,,1123.323667,,map,1,2.56
+s2-3-B,B,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,657.81175,24.32325,,812.781458,10.53775,0.479,974.816542,8,,,810.2325,,map,1,2.16
+s2-4-A,A,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,890.218208,,130.237542,1981.075083,48.106,0.355,3051.297083,7,,,1978.62425,,image,1,2.56
+s2-4-A,A,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,663.063625,,124.4955,1444.5515,7.32875,0.042625,2240.774708,8,,,1442.607,,image,1,2.16
+s2-4-B,B,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,896.060292,39.358667,,641.468042,8.416208,0.034959,905.542458,7,,,639.142208,,map,1,2.56
+s2-4-B,B,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,655.269291,24.028958,,1183.924667,7.420584,0.336834,1343.9175,8,,,1181.619417,,map,1,2.16
+s2-5-A,A,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,923.226375,,126.0085,1301.222625,56.451542,0.579791,2408.634583,7,,,1298.543708,,image,1,2.56
+s2-5-A,A,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,655.920583,,120.92925,1316.118708,6.04475,0.034166,2100.305208,8,,,1314.482833,,image,1,2.16
+s2-5-B,B,2,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,907.265375,40.517959,,692.700375,10.77925,0.022708,918.673792,7,,,691.799458,,map,1,2.56
+s2-5-B,B,2,2,results/day3/eight.pcm,Click the eight button.,dispatched,1001,616.717917,22.765958,,1192.074208,7.6155,0.342917,1336.614083,8,,,1190.176375,,map,1,2.16
+s3-1-A,A,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,928.046542,,123.104125,1409.536708,50.251,0.474709,2512.854125,7,,,1407.827917,,image,1,2.56
+s3-1-B,B,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,915.351709,40.433875,,1326.9425,8.779542,0.038125,1533.807667,7,,,1325.179833,,map,1,2.56
+s3-2-A,A,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,895.984958,,132.366167,1847.444042,48.433083,0.535166,2926.119458,7,,,1845.505708,,image,1,2.56
+s3-2-B,B,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,900.947208,46.542334,,519.478042,7.782875,0.037875,909.571542,7,,,516.523292,,map,1,2.56
+s3-3-A,A,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,890.858834,,131.135916,1136.612833,47.0715,0.031667,2207.083542,7,,,1134.014,,image,1,2.56
+s3-3-B,B,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,887.021958,42.540667,,506.547666,6.625167,0.037875,894.670333,7,,,503.987875,,map,1,2.56
+s3-4-A,A,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,889.865083,,157.4275,1403.121541,49.95475,0.50325,2502.143375,7,,,1399.826583,,image,1,2.56
+s3-4-B,B,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,918.280166,40.769083,,801.916333,10.429542,0.042208,1012.441041,7,,,799.074458,,map,1,2.56
+s3-5-A,A,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,891.076542,,134.767375,1381.964333,48.783334,0.226083,2458.099375,7,,,1380.298583,,image,1,2.56
+s3-5-B,B,3,1,results/diagnosis/08.pcm,Click the seven button.,dispatched,1,893.332875,38.302459,,661.662167,7.557834,0.034583,901.788167,7,,,659.594667,,map,1,2.56
+s4-1-A,A,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,890.241125,,123.382209,1427.886208,1.943375,,,,target_moved,164.33,1424.997958,,image,1,2.56
+s4-1-B,B,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,903.992959,36.086416,,837.997625,1.981667,,,,target_moved,70.087375,835.099666,,map,1,2.56
+s4-2-A,A,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,892.434667,,128.083083,1342.648583,2.071667,,,,target_moved,181.228333,1338.990916,,image,1,2.56
+s4-2-B,B,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,905.610416,39.47925,,751.327542,1.933333,,,,target_moved,77.814959,748.734959,,map,1,2.56
+s4-3-A,A,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,893.324875,,122.251083,1631.316375,1.92325,,,,target_moved,160.183875,1627.555875,,image,1,2.56
+s4-3-B,B,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,906.63825,41.2475,,2512.528958,1.990709,,,,target_moved,65.764041,2510.236916,,map,1,2.56
+s4-4-A,A,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,930.412625,,135.959416,2900.591875,1.956291,,,,target_moved,183.403833,2896.7875,,image,1,2.56
+s4-4-B,B,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,917.845,40.491875,,621.556541,2.417417,,,,target_moved,70.885708,618.737791,,map,1,2.56
+s4-5-A,A,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,892.453666,,128.287792,1721.938542,2.343084,,,,target_moved,168.435792,1717.692709,,image,1,2.56
+s4-5-B,B,4,1,results/diagnosis/08.pcm,Click the seven button.,validation,1,905.577792,41.055,,1139.514333,1.87175,,,,target_moved,69.469083,1137.115791,,map,1,2.56
+s5-1-A,A,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,1,384.261916,,143.419792,1376.440833,51.600666,0.459375,1958.057208,7,,,1373.548417,,image,1,2.96
+s5-1-B,B,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,2,355.454333,39.991834,,1771.398584,12.434583,0.351917,1661.551,8,,,,partial_transcript_changed,"map,map",2,2.96
+s5-2-A,A,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,1,331.942625,,119.080333,2245.200084,52.888583,0.423667,2750.88925,7,,,2242.476084,,image,1,2.96
+s5-2-B,B,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,2,353.242084,41.906209,,1678.261126,8.167792,0.314584,1560.967792,8,,,,partial_transcript_changed,"map,map",2,2.96
+s5-3-A,A,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,1,396.250541,,129.1105,1080.8395,51.801583,0.42875,1659.861208,7,,,1077.992709,,image,1,3.04
+s5-3-B,B,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,2,382.824417,41.908708,,2317.235792,11.935667,0.360833,2240.446375,8,,,,partial_transcript_changed,"map,map",2,2.96
+s5-4-A,A,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,1,391.964625,,126.046208,1215.795875,47.130292,0.441959,1782.998583,7,,,1213.384583,,image,1,3.04
+s5-4-B,B,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,2,380.441916,37.938625,,1180.379834,7.606833,0.045167,1087.604333,8,,,,partial_transcript_changed,"map,map",2,2.96
+s5-5-A,A,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,1,381.390292,,131.77425,1561.714083,46.31225,0.241625,2122.821875,7,,,1558.598166,,image,1,2.96
+s5-5-B,B,5,1,results/day3/correct.pcm,Click seven. Wait. Click eight.,dispatched,2,346.422209,40.306875,,1375.736542,7.493042,0.275291,1273.801625,8,,,,partial_transcript_changed,"map,map",2,2.96
