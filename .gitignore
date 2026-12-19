@@ -145,3 +145,6 @@ commit-files.txt
 # Only publish the root README
 *.md
 !/README.md
+
+# Local recordings and exports
+demo_clips/
